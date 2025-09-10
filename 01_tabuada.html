@@ -7,11 +7,15 @@
     */
 
     //Entrada
-
-
+const n = Number(prompt(`Qual número você deseja calcular a tabuada`))
+const m = [1, 2, 3, 4, 5, 6, 7, 8, 9]
     //Processamento
-
-
+    let multiplicação;
+let tabuada = []
+for (numero of m) {
+    multiplicação = n * numero;
+    tabuada.push(multiplicação)
+}
     //Saída
-    
+    document.write(` os resultados desta tabuada é ${tabuada}`);
 </script>
