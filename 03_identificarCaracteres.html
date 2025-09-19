@@ -1,3 +1,4 @@
+<meta charset="UTF-8" />
 <script>
     //Problema: Identificar Caracteres
     /*
@@ -6,11 +7,19 @@
     */
 
     //Entrada
-
+const palavra = prompt(`Informe uma palavra`).toLowerCase();
 
     //Processamento
-
-
+let consoantes = 0;
+let vogais = 0;
+for (caracter of palavra) {
+    if (caracter == "a" || caracter == "e" ||caracter == "i" ||caracter == "o" ||caracter == "u"){
+        vogais++
+    }
+    else{
+        consoantes++;
+    }
+}
     //Saída
-
+document.write(`A quantidade de vogais ${vogais} e a quantidade de consoates é ${consoantes}`)
 </script>

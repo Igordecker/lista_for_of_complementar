@@ -8,11 +8,47 @@
     */
 
     //Entrada
-
-
+let cidades = ["Porto Alegre", "Curitiba", "Florianópolis", "Joinville", "Blumenau", "Gramado", "Santa Maria", "Londrina", "Itajaí"];
     //Processamento
-
+let cidadessc = [];
+let cidadespr= [];
+let cidadesrs = [];
+for (cidade of cidades){
+    const estado = prompt(`Informe o estado da cidade ${cidade} sendo Santa Catarina - SC, Parana - PR ou Rip Grande do Sul - RS`).toLowerCase();
+    if(estado === "sc"){
+        cidadessc.push(cidade)
+    }
+    else if(estado === "pr"){
+        cidadespr.push(cidade)
+    }
+    else if(estado === "rs"){
+        cidadesrs.push(cidade)
+    }
+    else{
+        alert(`O valor do estado foi dado como inválido por favor tente novamente os valores validos são SC PR e RS`)
+    }
+}
 
     //Saída
-
-</script>
+ if(cidadessc.length > cidadespr.length && cidadessc.length > cidadesrs.length){
+    if(cidadespr.length>cidadesrs.length){
+ document.write(`A ordem dos estados em ordem descrencente é SC ${cidadessc.join(" - ")}, PR ${cidadespr.join(" - ")} e RS ${cidadesrs.join(" - ")}`)
+    }
+    else{document.write(`A ordem dos estados em ordem descrencente é SC ${cidadessc.join(" - ")}, PR ${cidadesrs.join(" - ")} e RS ${cidadespr.join(" - ")}`)
+    }
+ }
+ else if(cidadespr.length > cidadessc.length && cidadespr.length > cidadesrs.length){
+    if(cidadessc.length>cidadesrs.length){
+ document.write(`A ordem dos estados em ordem descrencente é SC ${cidadespr.join(" - ")}, PR ${cidadessc.join(" - ")} e RS ${cidadesrs.join(" - ")}`)
+    }
+    else{document.write(`A ordem dos estados em ordem descrencente é SC ${cidadespr.join(" - ")}, PR ${cidadesrs.join(" - ")} e RS ${cidadessc.join(" - ")}`)
+    }
+ }
+ else {
+      if(cidadessc.length>cidadespr.length){
+ document.write(`A ordem dos estados em ordem descrencente é SC ${cidadesrs.join(" - ")}, PR ${cidadessc.join(" - ")} e RS ${cidadespr.join(" - ")}`)
+    }
+    else{document.write(`A ordem dos estados em ordem descrencente é SC ${cidadesrs.join(" - ")}, PR ${cidadespr.join(" - ")} e RS ${cidadessc.join(" - ")}`)
+    }
+ }
+</script> 

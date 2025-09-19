@@ -1,3 +1,4 @@
+<meta charset="UTF-8" />
 <script>
     //Problema: Notas do Alunos
     /*
@@ -10,6 +11,19 @@
     const notasAluno = [7, 5, 9, 8];
 
     //Processamento
-let maiorNota = []
- let menorNota = []   
- let mediaDeNotas = 
+let maiorNota;
+ let menorNota;   
+ let soma = 0;
+ for (let nota of notasAluno) {
+    soma = soma + nota;
+    if(nota < menorNota){
+        menorNota = nota
+    }
+    if(nota > maiorNota){
+        maiorNota=nota
+    }
+ }
+ let media = soma/ notasAluno.length;
+ //saida
+ document.write(`A maior noaata foi ${maiorNota} a menor nota foi ${menorNota} e a média foi ${media.toFixed(2)}`);
+ </script>

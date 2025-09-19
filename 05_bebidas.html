@@ -7,11 +7,16 @@
     */
 
     //Entrada
-
-
+ let bebidas = ["Cerveja", "Vinho", "Suco Natural", "Tequila", "Água", "Refrigerante", "Vodka"];
     //Processamento
-
+let menoresdedezoito =[];
+for ( let bebida of bebidas){
+   const alcool = prompt(`Informe se a bebida ${bebida} possui alcool S-sim N-não`).toLowerCase()
+if(alcool == "n"){
+ menoresdedezoito.push(bebida)
+}
+}
 
     //Saída
-
+document.write(`A bebidas permitidas para menores de 18 anos são ${menoresdedezoito.join(" - ")}`);
 </script>

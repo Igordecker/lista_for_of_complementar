@@ -8,11 +8,17 @@
     */
 
     //Entrada
-
+let cores = ["Branco", "Azul", "Marrom", "Cinza", "Verde", "Amarelo", "Vermelho", "Preto"];
 
     //Processamento
-
+    let quantidadeFav = 0;
+for ( let cor of cores) {
+    const favorita = prompt(`Informe se você gosta da cor ${cor} S-sim N-Não`).toLowerCase();
+    if(favorita === "s"){
+quantidadeFav++
+    }
+}
 
     //Saída
-
+document.write(`A quantidade de cores que o usuário gosta é ${quantidadeFav}`)
 </script>
